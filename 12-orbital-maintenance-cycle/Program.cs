@@ -18,5 +18,4 @@ for (int cycle = 1; cycle <= 30; cycle++)
     {
         System.Console.WriteLine(cycle);
     }
-    // TODO: Skriv riktig resultat for cycle.
 }

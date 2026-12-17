@@ -1,16 +1,17 @@
 int energy = 52;
 string classification = "";
-if (energy < 52)
+if (energy < 20)
 {
-    classification = "Too low";
+    classification = "Dormant";
 }
-else if (energy > 52)
+else if (energy >= 20 && energy < 50)
 {
-    classification = "Too high";
+    classification = "Stable";
 }
-else
+else if (energy >= 50 && energy < 80)
 {
-    classification = "Perfect";
+    classification = "Unstable";
 }
-// TODO: Sett classification med if / else if / else.
+else classification = "Critical";
+
 Console.WriteLine($"Classification: {classification}");

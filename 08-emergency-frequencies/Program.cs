@@ -21,5 +21,3 @@ switch (signal)
         Console.WriteLine("Unknown signal");
         break;
 }
-
-// TODO: Lag switch med kombinerte case-labels.

@@ -8,8 +8,6 @@ while (charge > 0)
     charge -= drainPerCycle;
 }
 
-// TODO: Bruk while til å simulere utladingen.
-
 Console.WriteLine("Power cell offline.");
 
 

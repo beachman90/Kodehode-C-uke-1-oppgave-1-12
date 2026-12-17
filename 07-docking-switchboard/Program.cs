@@ -20,6 +20,4 @@ switch (dockingCode)
         break;
 }
 
-// TODO: Bruk switch statement til å sette instruction.
-
 Console.WriteLine(instruction);
